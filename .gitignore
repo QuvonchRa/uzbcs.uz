@@ -1,0 +1,19 @@
+# Maxfiy sozlamalar va mahalliy ma'lumotlar
+.env
+db.sqlite3
+backup/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+staticfiles/
+media/profiles/
+
+# IDE
+.vs/
+.idea/
+.vscode/
